@@ -1,0 +1,1418 @@
+/* =========================================
+   1. CONFIGURACIÓN GENERAL
+========================================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Poppins', Arial, Helvetica, sans-serif;
+    background: #f1f1f1;
+    color: #111;
+}
+
+img {
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+}
+
+
+/* =========================================
+   2. ENCABEZADO Y NAVEGACIÓN
+========================================= */
+
+.menu,
+.encabezado {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    width: 100%;
+    min-height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    padding: 10px 4%;
+    background: #fff;
+    border-bottom: 1px solid #e5e5e5;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, .05);
+}
+
+.menu {
+    height: 100px;
+}
+
+.logo {
+    width: 180px;
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.logo img {
+    width: 165px;
+    height: 75px;
+    display: block;
+    object-fit: contain;
+}
+
+.menu nav,
+.encabezado .navegacion {
+    flex: 1;
+    min-height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    gap: 12px;
+}
+
+.menu nav a,
+.encabezado .navegacion > a,
+.encabezado .navegacion .menu-ropa > a {
+    display: block;
+    padding: 15px 12px;
+    color: #111;
+    font-size: 14px;
+    white-space: nowrap;
+    transition: color .2s ease;
+}
+
+.menu nav a:hover,
+.encabezado .navegacion a:hover {
+    color: #777;
+}
+
+.menu nav a.activo,
+.encabezado .navegacion a.activo {
+    border-bottom: 2px solid #111;
+}
+
+.iconos {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 18px;
+    flex-shrink: 0;
+}
+
+.iconos a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #111;
+}
+
+.iconos span,
+.iconos .material-symbols-outlined {
+    font-size: 23px;
+    cursor: pointer;
+}
+
+
+/* =========================================
+   3. MENÚ DESPLEGABLE
+========================================= */
+
+.menu-ropa {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.submenu-ropa {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    min-width: 175px;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .18);
+    z-index: 1100;
+}
+
+.menu-ropa:hover .submenu-ropa,
+.menu-ropa:focus-within .submenu-ropa {
+    display: block;
+}
+
+.menu-ropa .submenu-ropa a {
+    display: block;
+    padding: 12px 16px;
+    font-size: 13px;
+}
+
+.submenu-ropa a:hover {
+    background: #eee;
+}
+
+
+/* =========================================
+   4. ESTRUCTURA GENERAL
+========================================= */
+
+main {
+    width: 100%;
+    padding: 20px 0 40px;
+}
+
+footer:not(.footer) {
+    width: 100%;
+    padding: 25px 15px;
+    background: #222;
+    color: #fff;
+    text-align: center;
+    font-size: 14px;
+}
+
+footer h3 {
+    margin-bottom: 8px;
+}
+
+
+/* =========================================
+   5. GALERÍA PRINCIPAL
+========================================= */
+
+.galeria {
+    width: 90%;
+    max-width: 1200px;
+    height: 550px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 2px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, .25);
+}
+
+.foto {
+    position: relative;
+    height: 550px;
+    overflow: hidden;
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+}
+
+.texto {
+    position: absolute;
+    bottom: 60px;
+    left: 0;
+    width: 100%;
+    padding: 0 10px;
+    color: #fff;
+    text-align: center;
+    text-shadow: 2px 2px 5px #000;
+}
+
+.texto h1 {
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+
+/* =========================================
+   6. VIDEO DE INICIO
+========================================= */
+
+.video-inicio {
+    padding: 45px 8%;
+    background: #222;
+    color: #fff;
+    text-align: center;
+}
+
+.texto-video h2 {
+    margin-bottom: 10px;
+    font-size: 28px;
+}
+
+.texto-video p {
+    margin-bottom: 25px;
+    color: #ddd;
+    font-size: 15px;
+}
+
+.contenedor-video {
+    width: 100%;
+    max-width: 850px;
+    margin: 0 auto;
+}
+
+.contenedor-video video {
+    width: 100%;
+    max-height: 480px;
+    display: block;
+    margin: 0 auto;
+    background: #000;
+    object-fit: contain;
+}
+
+
+/* =========================================
+   7. CATEGORÍAS DE INICIO
+========================================= */
+
+.categorias {
+    width: 100%;
+    padding: 30px 0 20px;
+    background: #fff;
+    text-align: center;
+}
+
+.categorias h2 {
+    margin-bottom: 15px;
+    font-size: 18px;
+    font-weight: 500;
+}
+
+.menu-categorias {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 0 8% 15px;
+}
+
+.menu-categorias a {
+    padding: 8px 25px;
+    color: #111;
+    font-size: 16px;
+}
+
+.menu-categorias a:hover {
+    color: #777;
+}
+
+
+/* =========================================
+   8. PRODUCTOS DESTACADOS
+========================================= */
+
+.productos {
+    width: 100%;
+    padding: 40px 5%;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 30px;
+    background: #f1f1f1;
+}
+
+.productos .producto {
+    width: 100%;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    overflow: hidden;
+    padding: 0 0 25px;
+    background: #fff;
+    border: 0;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .08);
+    text-align: center;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.productos .producto:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(0, 0, 0, .13);
+}
+
+.productos .producto img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    margin: 0;
+    object-fit: cover;
+    object-position: center;
+    background: #eee;
+}
+
+.productos .nombre-producto {
+    width: 100%;
+    margin: 22px 10px 12px;
+    padding: 0 12px;
+    color: #111;
+    font-size: 17px;
+    text-align: center;
+}
+
+.productos .precio {
+    margin: 8px 0 0;
+    color: #111;
+    font-size: 25px;
+    font-weight: 800;
+}
+
+
+/* =========================================
+   9. PÁGINA GENERAL DE ROPA
+========================================= */
+
+.pagina-ropa {
+    width: 100%;
+    min-height: 600px;
+    padding: 60px 6%;
+    background: #f5f5f5;
+}
+
+.encabezado-ropa {
+    margin-bottom: 50px;
+    text-align: center;
+}
+
+.encabezado-ropa span {
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.encabezado-ropa h1,
+.pagina-ropa h1 {
+    margin: 15px 0;
+    color: #111;
+    font-size: 38px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    text-align: center;
+}
+
+.encabezado-ropa p {
+    color: #666;
+    font-size: 12px;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.pagina-ropa h2 {
+    margin: 15px 0 35px;
+    color: #555;
+    font-size: 15px;
+    font-weight: 500;
+    letter-spacing: 2px;
+    text-align: center;
+}
+
+.categorias-ropa {
+    width: 100%;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.categoria-ropa {
+    height: 100%;
+    overflow: hidden;
+    border: 0;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .07);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.categoria-ropa:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, .13);
+}
+
+.categoria-ropa > a {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    line-height: 0;
+}
+
+.categoria-ropa img,
+.categoria-ropa .card-img-top {
+    display: block;
+    width: 100%;
+    height: 420px;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    border-radius: 0;
+    object-fit: cover;
+}
+
+.categoria-ropa .card-body {
+    padding: 25px 20px;
+    text-align: center;
+}
+
+.etiqueta-categoria {
+    display: block;
+    margin-bottom: 12px;
+    color: #888;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.nombre-categoria {
+    display: block;
+    margin-bottom: 12px;
+    color: #111;
+    font-size: 21px;
+    font-weight: 800;
+    letter-spacing: 1px;
+}
+
+.nombre-categoria:hover {
+    color: #777;
+}
+
+.categoria-ropa .card-body p {
+    margin-bottom: 22px;
+    color: #777;
+    font-size: 13px;
+}
+
+.boton-categoria {
+    display: inline-block;
+    padding: 12px 25px;
+    background: #111;
+    color: #fff;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    transition: .3s;
+}
+
+.boton-categoria:hover {
+    background: #444;
+    color: #fff;
+}
+
+.mensaje-ropa {
+    margin-top: 75px;
+    padding: 55px 20px;
+    background: #111;
+    color: #fff;
+    text-align: center;
+}
+
+.mensaje-ropa h2 {
+    color: #fff;
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.mensaje-ropa p {
+    margin-top: 12px;
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+
+/* =========================================
+   10. ENCABEZADOS DE CATÁLOGOS
+========================================= */
+
+.titulo-hombre,
+.titulo-mujer,
+.titulo-accesorios {
+    padding: 65px 20px 35px;
+    background: #f5f5f5;
+    text-align: center;
+}
+
+.titulo-hombre h1,
+.titulo-mujer h1,
+.titulo-accesorios h1 {
+    margin: 0;
+    color: #111;
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.titulo-hombre p,
+.titulo-mujer p,
+.titulo-accesorios p {
+    margin-top: 15px;
+    color: #777;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.etiqueta-catalogo {
+    display: block;
+    margin-bottom: 15px;
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+
+/* =========================================
+   11. BARRAS DE CATEGORÍAS
+========================================= */
+
+.categorias-hombre,
+.categorias-mujer,
+.categorias-accesorios {
+    min-height: 72px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 22px 20px;
+    background: #fff;
+}
+
+.categorias-hombre span,
+.categorias-mujer span,
+.categorias-accesorios span {
+    color: #777;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.categorias-hombre a,
+.categorias-mujer a,
+.categorias-accesorios a {
+    color: #111;
+    font-size: 12px;
+    font-weight: 600;
+    transition: color .3s;
+}
+
+.categorias-hombre a:hover,
+.categorias-mujer a:hover,
+.categorias-accesorios a:hover {
+    color: #888;
+}
+
+
+/* =========================================
+   12. CATÁLOGOS DE PRODUCTOS
+========================================= */
+
+.catalogo-hombre,
+.catalogo-mujer,
+.catalogo-accesorios {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 40px 4%;
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    align-items: stretch;
+    gap: 25px;
+    background: #f1f1f1;
+}
+
+.producto-hombre,
+.producto-mujer,
+.producto-accesorio {
+    min-width: 0;
+    padding: 0 0 25px;
+    overflow: hidden;
+    border: 0;
+    border-radius: 12px;
+    background: #fff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, .08);
+    text-align: center;
+    transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.producto-hombre:hover,
+.producto-mujer:hover,
+.producto-accesorio:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, .12);
+}
+
+.producto-hombre img,
+.producto-mujer img,
+.producto-accesorio img {
+    display: block;
+    width: 100%;
+    height: 420px;
+    margin: 0;
+    padding: 0;
+    object-fit: cover;
+    object-position: center;
+    background: #fff;
+}
+
+.producto-hombre p,
+.producto-mujer p,
+.producto-accesorio p {
+    margin: 18px 10px 8px;
+    padding: 0 10px;
+    color: #333;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.producto-hombre .precio,
+.producto-mujer .precio,
+.producto-accesorio .precio {
+    margin-top: 12px;
+    color: #111;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+
+/* =========================================
+   13. GALERÍA SOCIAL / NEXFIT COMMUNITY
+========================================= */
+
+.galeria-social {
+    width: 100%;
+    padding: 65px 5%;
+    background: #f1f1f1;
+    text-align: center;
+}
+
+.encabezado-galeria {
+    margin-bottom: 35px;
+}
+
+.etiqueta-galeria {
+    display: inline-block;
+    margin-bottom: 15px;
+    color: #777;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 4px;
+}
+
+.encabezado-galeria h2 {
+    margin-bottom: 15px;
+    color: #111;
+    font-size: 36px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+.encabezado-galeria p {
+    color: #666;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.galeria-social .grid-galeria {
+    width: 100%;
+    max-width: 1350px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-auto-rows: 300px;
+    gap: 12px;
+}
+
+.foto-social,
+.video-social {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    overflow: hidden;
+    background: #ddd;
+}
+
+.foto-social img,
+.video-social video {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform .5s ease;
+}
+
+.foto-social:hover img {
+    transform: scale(1.06);
+}
+
+.video-social {
+    background: #111;
+}
+
+.seguir-instagram {
+    padding-top: 45px;
+}
+
+.seguir-instagram p {
+    color: #777;
+    font-size: 11px;
+    letter-spacing: 3px;
+}
+
+.seguir-instagram h3 {
+    margin: 12px 0 22px;
+    color: #111;
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.seguir-instagram a {
+    display: inline-block;
+    padding: 13px 30px;
+    border: 2px solid #111;
+    color: #111;
+    font-size: 12px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.seguir-instagram a:hover {
+    background: #111;
+    color: #fff;
+}
+
+
+/* =========================================
+   14. FOOTER NEXFIT
+========================================= */
+
+.footer {
+    width: 100%;
+    padding: 65px 6% 0;
+    background: #101010;
+    color: #fff;
+}
+
+.footer-contenido {
+    max-width: 1400px;
+    margin: auto;
+    padding-bottom: 55px;
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1.3fr 1fr;
+    gap: 55px;
+}
+
+.footer-marca {
+    text-align: left;
+}
+
+.footer-marca img {
+    width: 175px;
+    height: 95px;
+    display: block;
+    margin-bottom: 20px;
+    object-fit: contain;
+    background: transparent;
+}
+
+.footer-marca h2 {
+    margin-bottom: 8px;
+    font-size: 32px;
+    font-weight: 800;
+    letter-spacing: 4px;
+}
+
+.footer-marca p {
+    margin-bottom: 20px;
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 4px;
+}
+
+.footer-marca span {
+    display: block;
+    max-width: 280px;
+    color: #999;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-enlaces h3,
+.footer-contacto h3 {
+    position: relative;
+    margin-bottom: 28px;
+    padding-bottom: 13px;
+    font-size: 13px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.footer-enlaces h3::after,
+.footer-contacto h3::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 35px;
+    height: 2px;
+    background: #fff;
+}
+
+.footer-enlaces a {
+    display: block;
+    width: fit-content;
+    margin-bottom: 15px;
+    color: #aaa;
+    font-size: 13px;
+    transition: .3s ease;
+}
+
+.footer-enlaces a:hover {
+    padding-left: 7px;
+    color: #fff;
+}
+
+.footer-contacto p {
+    margin-bottom: 13px;
+    color: #aaa;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-contacto a {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    color: #bdbdbd;
+    transition: .3s;
+}
+
+.footer-contacto a:hover {
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+
+/* =========================================
+   15. REDES SOCIALES
+========================================= */
+
+.footer-redes {
+    margin-top: 30px;
+    padding: 35px 20px;
+    border-top: 1px solid #333;
+    text-align: center;
+}
+
+.footer-redes h3 {
+    margin-bottom: 10px;
+    color: #fff;
+    font-size: 15px;
+    letter-spacing: 2px;
+}
+
+.footer-redes p {
+    margin-bottom: 20px;
+    color: #aaa;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.redes-sociales {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+}
+
+.redes-sociales img {
+    width: 27px;
+    height: 27px;
+    transition: .3s;
+}
+
+.redes-sociales a:hover img {
+    transform: translateY(-5px);
+}
+
+
+/* =========================================
+   16. MÉTODOS DE PAGO
+========================================= */
+
+.metodos-pago {
+    width: 100%;
+    padding: 25px 20px;
+    text-align: center;
+}
+
+.metodos-pago p {
+    margin-bottom: 20px;
+    color: #aaa;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+.iconos-pago {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+
+.iconos-pago img {
+    width: 45px;
+    height: 30px;
+    object-fit: contain;
+    opacity: .85;
+    transition: .3s;
+}
+
+.iconos-pago img:hover {
+    opacity: 1;
+    transform: translateY(-3px);
+}
+
+
+/* =========================================
+   17. DERECHOS RESERVADOS
+========================================= */
+
+.footer-inferior {
+    max-width: 1400px;
+    min-height: 85px;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+    border-top: 1px solid #333;
+}
+
+.footer-inferior p {
+    color: #777;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+
+/* =========================================
+   18. PANEL LATERAL DE INICIO DE SESIÓN
+========================================= */
+
+.login-toggle {
+    display: none;
+}
+
+/* Fondo oscuro */
+
+.login-overlay {
+    position: fixed;
+    inset: 0;
+    z-index: 9998;
+    background: rgba(0, 0, 0, .65);
+    opacity: 0;
+    visibility: hidden;
+    transition: .4s;
+}
+
+/* Panel lateral */
+
+.login-panel {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 450px;
+    max-width: 90%;
+    height: 100vh;
+    padding: 25px;
+    overflow-y: auto;
+    box-sizing: border-box;
+    background: #fff;
+    z-index: 9999;
+    transform: translateX(-100%);
+    transition: transform .4s ease;
+}
+
+/* Abrir panel */
+
+.login-toggle:checked ~ .login-panel {
+    transform: translateX(0);
+}
+
+.login-toggle:checked ~ .login-overlay {
+    opacity: 1;
+    visibility: visible;
+}
+
+/* Encabezado */
+
+.login-encabezado {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 18px;
+    border-bottom: 1px solid #ddd;
+}
+
+.login-encabezado img {
+    width: 145px;
+    height: 65px;
+    object-fit: contain;
+}
+
+.cerrar-login {
+    font-size: 30px;
+    cursor: pointer;
+    color: #333;
+}
+
+/* Contenido */
+
+.login-contenido {
+    padding-top: 25px;
+}
+
+.login-contenido h2 {
+    font-size: 21px;
+    letter-spacing: 2px;
+    line-height: 1.5;
+}
+
+.login-contenido > p {
+    margin-bottom: 25px;
+    color: #555;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+/* Campos */
+
+.login-contenido input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+    outline: none;
+}
+
+.login-contenido input:focus {
+    border-color: #111;
+}
+
+/* Recuperar contraseña */
+
+.recuperar-password {
+    display: block;
+    margin-top: -5px;
+    margin-bottom: 20px;
+    color: #333;
+    font-size: 12px;
+    text-align: right;
+    text-decoration: underline;
+}
+
+.recuperar-password:hover {
+    color: #888;
+}
+
+/* Botones */
+
+.boton-login,
+.boton-shop {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: none;
+    background: #111;
+    color: #fff;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    letter-spacing: 1px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.boton-login:hover,
+.boton-shop:hover {
+    background: #444;
+}
+
+/* Política de privacidad */
+
+.login-politica {
+    margin-top: 25px;
+    margin-bottom: 25px;
+    color: #555;
+    font-size: 11px !important;
+    line-height: 1.7;
+}
+
+.login-politica a {
+    color: #111;
+    text-decoration: underline;
+}
+
+/* GIF */
+
+.login-gif {
+    width: 100%;
+    margin-top: 40px;
+    padding-bottom: 20px;
+    text-align: center;
+}
+
+.login-gif img {
+    width: 100%;
+    max-height: 220px;
+    object-fit: contain;
+}
+
+/* Icono de perfil */
+
+.icono-perfil {
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+}
+
+.icono-perfil:hover {
+    opacity: .6;
+}
+
+
+/* =========================================
+   19. DISEÑO RESPONSIVO: TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+
+    .catalogo-hombre,
+    .catalogo-mujer,
+    .catalogo-accesorios {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .footer-contenido {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+
+}
+
+@media (max-width: 850px) {
+
+    .productos {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .galeria-social .grid-galeria {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        grid-auto-rows: 270px;
+    }
+
+    .video-social {
+        grid-column: auto;
+    }
+
+    .contenido-entrenamiento {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+
+/* =========================================
+   20. DISEÑO RESPONSIVO: CELULAR
+========================================= */
+
+@media (max-width: 600px) {
+
+    .menu,
+    .encabezado {
+        min-height: auto;
+        height: auto;
+        flex-direction: column;
+        gap: 8px;
+        padding: 12px 15px;
+    }
+
+    .logo {
+        width: 150px;
+        height: 65px;
+    }
+
+    .logo img {
+        width: 140px;
+        height: 60px;
+    }
+
+    .menu nav,
+    .encabezado .navegacion {
+        width: 100%;
+        min-height: auto;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 2px;
+    }
+
+    .menu nav a,
+    .encabezado .navegacion > a,
+    .encabezado .navegacion .menu-ropa > a {
+        padding: 9px 7px;
+        font-size: 11px;
+    }
+
+    .iconos {
+        display: none;
+    }
+
+    .galeria {
+        width: 95%;
+        height: 350px;
+    }
+
+    .foto {
+        height: 350px;
+    }
+
+    .texto {
+        bottom: 25px;
+    }
+
+    .texto h1 {
+        font-size: 17px;
+    }
+
+    .productos {
+        grid-template-columns: 1fr;
+        padding: 30px 5%;
+    }
+
+    .productos .producto img {
+        height: 350px;
+    }
+
+    .pagina-ropa {
+        padding: 40px 5%;
+    }
+
+    .pagina-ropa h1,
+    .encabezado-ropa h1 {
+        font-size: 28px;
+    }
+
+    .categoria-ropa img,
+    .categoria-ropa .card-img-top {
+        height: 320px;
+    }
+
+    .titulo-hombre h1,
+    .titulo-mujer h1,
+    .titulo-accesorios h1 {
+        font-size: 27px;
+    }
+
+    .catalogo-hombre,
+    .catalogo-mujer,
+    .catalogo-accesorios {
+        grid-template-columns: 1fr;
+        padding: 25px 5%;
+    }
+
+    .producto-hombre img,
+    .producto-mujer img,
+    .producto-accesorio img {
+        height: 420px;
+    }
+
+    .galeria-social {
+        padding: 45px 5%;
+    }
+
+    .encabezado-galeria h2 {
+        font-size: 25px;
+    }
+
+    .encabezado-galeria p {
+        font-size: 10px;
+        line-height: 1.7;
+    }
+
+    .galeria-social .grid-galeria {
+        grid-template-columns: 1fr;
+        grid-auto-rows: 300px;
+    }
+
+    .seguir-instagram h3 {
+        font-size: 23px;
+    }
+
+    .footer {
+        padding: 45px 7% 0;
+    }
+
+    .footer-contenido {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        text-align: center;
+    }
+
+    .footer-marca {
+        text-align: center;
+    }
+
+    .footer-marca img {
+        margin: 0 auto 20px;
+    }
+
+    .footer-marca span {
+        margin: auto;
+    }
+
+    .footer-enlaces h3::after,
+    .footer-contacto h3::after {
+        left: 50%;
+        transform: translateX(-50%);
+    }
+
+    .footer-enlaces a {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .footer-inferior {
+        flex-direction: column;
+        justify-content: center;
+        padding: 22px 0;
+        text-align: center;
+    }
+
+}
+
+
+/* =========================================
+   21. RESPONSIVO DEL PANEL DE INICIO
+========================================= */
+
+@media (max-width: 500px) {
+
+    .login-panel {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .login-contenido h2 {
+        font-size: 18px;
+    }
+
+}

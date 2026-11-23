@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>NEXFIT | Colección Deportiva</title>
+
+    <!-- BOOTSTRAP CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- CSS PROPIO -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- ICONOS -->
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" rel="stylesheet">
+
+</head>
+
+<body>
+
+
+    <!-- =====================================
+         PANEL LATERAL DE INICIO DE SESIÓN
+    ====================================== -->
+
+    <input type="checkbox" id="login-toggle" class="login-toggle">
+
+    <!-- FONDO OSCURO -->
+
+    <label for="login-toggle" class="login-overlay"></label>
+
+
+    <!-- PANEL LATERAL -->
+
+    <aside class="login-panel">
+
+        <!-- ENCABEZADO DEL PANEL -->
+
+        <div class="login-encabezado">
+
+            <img src="imgs/pag_principal/Logotipo minimalista NEXFIT deportivo.png"
+                 alt="NEXFIT">
+
+            <label for="login-toggle" class="cerrar-login">
+                &times;
+            </label>
+
+        </div>
+
+
+        <!-- CONTENIDO DEL INICIO DE SESIÓN -->
+
+        <div class="login-contenido">
+
+            <h2>INICIA SESIÓN EN TU CUENTA</h2>
+
+            <p>
+                Accede a tus recompensas, recomendaciones y mucho más.
+            </p>
+
+            <form>
+
+                <input type="email"
+                       placeholder="Correo electrónico"
+                       required>
+
+                <input type="password"
+                       placeholder="Contraseña"
+                       required>
+
+                <a href="#" class="recuperar-password">
+                    ¿Olvidaste tu contraseña?
+                </a>
+
+                <button type="button" class="boton-login">
+                    INICIAR SESIÓN O REGÍSTRATE
+                </button>
+
+            </form>
+
+
+            <button type="button" class="boton-shop">
+                INICIAR SESIÓN CON SHOP
+            </button>
+
+
+            <!-- POLÍTICA Y TÉRMINOS -->
+
+            <p class="login-politica">
+
+                Al iniciar sesión, aceptas nuestra
+
+                <a href="Documentos/politica-privacidad.pdf"
+                   target="_blank">
+
+                    Política de privacidad
+
+                </a>
+
+                y los
+
+                <a href="#">
+                    Términos de servicio
+                </a>.
+
+            </p>
+
+        </div>
+
+
+        <!-- GIF NEXFIT -->
+
+        <div class="login-gif">
+
+            <img src="imgs/pag_principal/gif/gifff.gif"
+                 alt="Animación NEXFIT">
+
+        </div>
+
+    </aside>
+
+
+
+    <!-- =================================
+         ENCABEZADO NEXFIT
+    ================================== -->
+
+    <header class="menu">
+
+        <div class="logo">
+
+            <a href="tienda.html">
+
+                <img src="imgs/pag_principal/Logotipo minimalista NEXFIT deportivo.png"
+                     alt="NEXFIT Ropa Deportiva">
+
+            </a>
+
+        </div>
+
+
+        <nav>
+
+            <a href="tienda.html">INICIO ▼</a>
+
+            <div class="menu-ropa">
+
+                <a href="ropa.html" class="activo">ROPA ▼</a>
+
+                <div class="submenu-ropa">
+
+                    <a href="hombre.html">HOMBRE ▼</a>
+
+                    <a href="mujer.html">MUJER ▼</a>
+
+                </div>
+
+            </div>
+
+            <a href="accesorios.html">ACCESORIOS ▼</a>
+
+            <a href="#">OFERTAS ▼</a>
+
+        </nav>
+
+
+        <!-- ICONOS -->
+
+        <div class="iconos">
+
+            <span class="material-symbols-outlined">
+                search
+            </span>
+
+            <span class="material-symbols-outlined">
+                shopping_bag
+            </span>
+
+            <!-- ICONO DE PERFIL -->
+
+            <label for="login-toggle" class="icono-perfil">
+
+                <span class="material-symbols-outlined">
+                    person
+                </span>
+
+            </label>
+
+        </div>
+
+    </header>
+
+
+
+    <!-- =================================
+         CONTENIDO PRINCIPAL
+    ================================== -->
+
+    <main class="pagina-ropa">
+
+
+        <!-- ENCABEZADO DE CATEGORÍAS -->
+
+        <section class="encabezado-ropa">
+
+            <span>COLECCIÓN NEXFIT</span>
+
+            <h1>ROPA DEPORTIVA</h1>
+
+            <p>
+                ENCUENTRA TU ESTILO. SUPERA TUS LÍMITES.
+            </p>
+
+        </section>
+
+
+
+        <!-- =================================
+             CATEGORÍAS DE ROPA
+        ================================== -->
+
+        <section class="categorias-ropa row justify-content-center g-4">
+
+
+            <!-- MUJER -->
+
+            <div class="col-md-5 col-lg-4">
+
+                <div class="card categoria-ropa h-100">
+
+                    <a href="mujer.html">
+
+                        <img src="imgs/ropa/img_mujer.png"
+                             class="card-img-top"
+                             alt="Colección deportiva femenina">
+
+                    </a>
+
+
+                    <div class="card-body text-center">
+
+                        <span class="etiqueta-categoria">
+                            NEXFIT WOMEN
+                        </span>
+
+                        <a href="mujer.html" class="nombre-categoria">
+
+                            COLECCIÓN MUJER
+
+                        </a>
+
+                        <p>
+                            Diseñada para moverte con confianza y estilo.
+                        </p>
+
+                        <a href="mujer.html" class="boton-categoria">
+
+                            EXPLORAR COLECCIÓN
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+
+            <!-- HOMBRE -->
+
+            <div class="col-md-5 col-lg-4">
+
+                <div class="card categoria-ropa h-100">
+
+                    <a href="hombre.html">
+
+                        <img src="imgs/ropa/img_hombre.png"
+                             class="card-img-top"
+                             alt="Colección deportiva masculina">
+
+                    </a>
+
+
+                    <div class="card-body text-center">
+
+                        <span class="etiqueta-categoria">
+                            NEXFIT MEN
+                        </span>
+
+                        <a href="hombre.html" class="nombre-categoria">
+
+                            COLECCIÓN HOMBRE
+
+                        </a>
+
+                        <p>
+                            Comodidad, rendimiento y personalidad.
+                        </p>
+
+                        <a href="hombre.html" class="boton-categoria">
+
+                            EXPLORAR COLECCIÓN
+
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+        </section>
+
+
+
+        <!-- MENSAJE DE MARCA -->
+
+        <section class="mensaje-ropa">
+
+            <h2>DEFINE YOUR STYLE.</h2>
+
+            <p>
+                NEXFIT. TU ESTILO, TUS REGLAS.
+            </p>
+
+        </section>
+
+
+    </main>
+
+
+
+    <!-- =================================
+         FOOTER NEXFIT
+    ================================== -->
+
+    <footer class="footer">
+
+
+        <div class="footer-contenido">
+
+
+            <!-- IDENTIDAD DE MARCA -->
+
+            <div class="footer-marca">
+
+                <img
+                    src="imgs/pag_principal/Logotipo minimalista NEXFIT blanco.png"
+                    alt="Logotipo NEXFIT">
+
+                <h2>NEXFIT</h2>
+
+                <p>SUPERA TUS LÍMITES</p>
+
+                <span>
+                    Ropa deportiva para quienes nunca se detienen.
+                </span>
+
+            </div>
+
+
+
+            <!-- EXPLORAR -->
+
+            <div class="footer-enlaces">
+
+                <h3>EXPLORAR</h3>
+
+                <a href="tienda.html">Inicio</a>
+
+                <a href="ropa.html">Ropa</a>
+
+                <a href="hombre.html">Hombre</a>
+
+                <a href="mujer.html">Mujer</a>
+
+                <a href="accesorios.html">Accesorios</a>
+
+            </div>
+
+
+
+            <!-- ATENCIÓN AL CLIENTE -->
+
+            <div class="footer-enlaces">
+
+                <h3>ATENCIÓN AL CLIENTE</h3>
+
+                <a href="#">Preguntas frecuentes</a>
+
+                <a href="#">Envíos</a>
+
+                <a href="#">Cambios y devoluciones</a>
+
+                <a href="Documentos/politica-privacidad.pdf"
+                   target="_blank">
+
+                    Política de privacidad
+
+                </a>
+
+            </div>
+
+
+
+            <!-- CONTACTO -->
+
+            <div class="footer-contacto">
+
+                <h3>CONTÁCTANOS</h3>
+
+                <p>Estamos para ayudarte.</p>
+
+                <a href="mailto:contacto@nexfit.com">
+
+                    <span class="material-symbols-outlined">
+                        mail
+                    </span>
+
+                    contacto@nexfit.com
+
+                </a>
+
+                <p>Horario: Lunes a viernes</p>
+
+            </div>
+
+        </div>
+
+
+
+        <!-- REDES SOCIALES -->
+
+        <div class="footer-redes">
+
+            <h3>SÍGUENOS EN NUESTRAS REDES</h3>
+
+            <p>FORMA PARTE DE LA COMUNIDAD NEXFIT.</p>
+
+            <div class="redes-sociales">
+
+
+                <a href="https://www.instagram.com/" target="_blank">
+                    <img src="https://cdn.svglogos.dev/logos/instagram-icon.svg" alt="Instagram">
+                </a>
+
+                <a href="https://www.facebook.com/" target="_blank">
+                    <img src="https://cdn.svglogos.dev/logos/facebook.svg" alt="Facebook">
+                </a>
+
+                <a href="https://www.tiktok.com/" target="_blank">
+                    <img src="https://cdn.svglogos.dev/logos/tiktok-icon.svg" alt="TikTok">
+                </a>
+
+                <a href="https://www.whatsapp.com/" target="_blank">
+                    <img src="https://cdn.svglogos.dev/logos/whatsapp-icon.svg" alt="WhatsApp">
+                </a>
+            </div>
+
+        </div>
+
+
+
+        <!-- MÉTODOS DE PAGO -->
+
+        <div class="metodos-pago">
+
+            <p>MÉTODOS DE PAGO</p>
+
+            <div class="iconos-pago">
+
+                <img src="https://cdn.svglogos.dev/logos/visaelectron.svg"
+                     alt="Visa">
+
+                <img src="https://cdn.svglogos.dev/logos/mastercard.svg"
+                     alt="Mastercard">
+
+                <img src="https://cdn.svglogos.dev/logos/paypal.svg"
+                     alt="PayPal">
+
+                <img src="https://cdn.svglogos.dev/logos/amex.svg"
+                     alt="American Express">
+
+                <img src="https://cdn.svglogos.dev/logos/apple-pay.svg"
+                     alt="Apple Pay">
+
+                <img src="https://cdn.svglogos.dev/logos/google-pay.svg"
+                     alt="Google Pay">
+
+            </div>
+
+        </div>
+
+
+
+        <!-- DERECHOS RESERVADOS -->
+
+        <div class="footer-inferior">
+
+            <p>
+                © 2026 NEXFIT. TODOS LOS DERECHOS RESERVADOS.
+            </p>
+
+            <p>
+                DISEÑADO PARA SUPERAR TUS LÍMITES.
+            </p>
+
+        </div>
+
+
+    </footer>
+
+
+</body>
+
+</html>
