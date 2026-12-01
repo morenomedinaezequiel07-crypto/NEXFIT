@@ -1416,3 +1416,16 @@ footer h3 {
     }
 
 }
+/* Adaptación para tablets */
+@media (max-width: 768px) {
+
+    /* Aquí van los ajustes para tablets */
+
+}
+
+/* Adaptación para celulares */
+@media (max-width: 480px) {
+
+    /* Aquí van los ajustes para celulares */
+
+}
