@@ -579,84 +579,8 @@
         </div>
 
     </footer>
-<script>
-document.addEventListener("DOMContentLoaded", function () {
 
-    const contenedor = document.querySelector(".iconos");
-
-    if (!contenedor) {
-        console.log("No se encontró el contenedor de iconos");
-        return;
-    }
-
-    // Forzar que el contenedor se muestre
-    contenedor.style.display = "flex";
-    contenedor.style.visibility = "visible";
-    contenedor.style.opacity = "1";
-    contenedor.style.justifyContent = "center";
-    contenedor.style.alignItems = "center";
-    contenedor.style.gap = "25px";
-    contenedor.style.width = "100%";
-    contenedor.style.padding = "10px 0";
-    contenedor.style.position = "relative";
-    contenedor.style.zIndex = "999";
-
-    // Icono de búsqueda
-    const busqueda = contenedor.querySelector("span:nth-child(1)");
-
-    if (busqueda) {
-        busqueda.innerHTML = `
-            <svg width="26" height="26" viewBox="0 0 24 24"
-                 fill="none" stroke="currentColor" stroke-width="2"
-                 stroke-linecap="round">
-                <circle cx="10.5" cy="10.5" r="6.5"></circle>
-                <path d="M16 16l5 5"></path>
-            </svg>
-        `;
-    }
-
-    // Icono de carrito
-    const carrito = contenedor.querySelector("span:nth-child(2)");
-
-    if (carrito) {
-        carrito.innerHTML = `
-            <svg width="26" height="26" viewBox="0 0 24 24"
-                 fill="none" stroke="currentColor" stroke-width="2"
-                 stroke-linecap="round" stroke-linejoin="round">
-                <path d="M3 3h2l2.5 12h11l2-8H6"></path>
-                <circle cx="9" cy="19" r="1.5"></circle>
-                <circle cx="18" cy="19" r="1.5"></circle>
-            </svg>
-        `;
-    }
-
-    // Icono de perfil
-    const perfil = contenedor.querySelector(".icono-perfil");
-
-    if (perfil) {
-        perfil.innerHTML = `
-            <svg width="26" height="26" viewBox="0 0 24 24"
-                 fill="none" stroke="currentColor" stroke-width="2"
-                 stroke-linecap="round" stroke-linejoin="round">
-                <circle cx="12" cy="8" r="4"></circle>
-                <path d="M4 21c0-4.5 3.5-7 8-7s8 2.5 8 7"></path>
-            </svg>
-        `;
-
-        perfil.style.display = "inline-flex";
-        perfil.style.visibility = "visible";
-        perfil.style.cursor = "pointer";
-    }
-
-    // Estilos de los iconos
-    contenedor.querySelectorAll("svg").forEach(function (icono) {
-        icono.style.display = "block";
-        icono.style.color = "#111";
-        icono.style.flexShrink = "0";
-    });
-
-});
-</script>
 </body>
 
 </html>
+ 

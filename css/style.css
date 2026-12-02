@@ -1416,100 +1416,44 @@ footer h3 {
     }
 
 }
-/* Adaptación para tablets */
-@media (max-width: 768px) {
-
-    /* Aquí van los ajustes para tablets */
-
-}
-
-/* Adaptación para celulares */
-@media (max-width: 480px) {
-
-    /* Aquí van los ajustes para celulares */
-
-}
-
 /* =========================================
-   22. CORRECCIÓN FINAL PARA ICONOS Y MÓVIL
-   Este bloque sobrescribe los estilos anteriores.
+   AJUSTES PARA CELULAR
 ========================================= */
 
 @media (max-width: 600px) {
-    .menu {
+
+    /* Mostrar los iconos del encabezado */
+    .iconos {
         display: flex;
-        flex-direction: column;
-        align-items: center;
-        height: auto;
-        min-height: 0;
-        overflow: visible;
-    }
-
-    .menu .iconos {
-        display: flex !important;
-        visibility: visible !important;
-        opacity: 1 !important;
         width: 100%;
-        min-height: 42px;
-        height: auto;
-        flex: 0 0 auto;
-        align-items: center;
         justify-content: center;
-        gap: 25px;
-        margin: 8px 0 4px;
-        padding: 8px 0;
-        position: relative;
-        z-index: 999;
-        overflow: visible;
+        align-items: center;
+        gap: 22px;
+        margin: 5px 0 8px;
     }
 
-    .menu .iconos > span.material-symbols-outlined,
-    .menu .iconos .icono-perfil,
-    .menu .iconos .icono-perfil > span.material-symbols-outlined {
-        display: inline-flex !important;
-        visibility: visible !important;
-        opacity: 1 !important;
-        align-items: center;
-        justify-content: center;
-        color: #111 !important;
-        font-family: 'Material Symbols Outlined' !important;
-        font-size: 25px !important;
-        font-weight: normal;
-        font-style: normal;
+    .iconos span,
+    .iconos .material-symbols-outlined {
+        font-size: 24px;
         line-height: 1;
-        font-feature-settings: 'liga';
-        -webkit-font-feature-settings: 'liga';
-        cursor: pointer;
     }
 
-    .menu .iconos .icono-perfil {
-        padding: 0;
-        margin: 0;
-        border: 0;
-        background: transparent;
-    }
-
-    /* Galería adaptada a la pantalla del celular */
+    /* Mejorar la proporción de la galería */
     .galeria {
         width: 95%;
         height: auto;
         grid-template-columns: 1fr;
-        gap: 12px;
     }
 
     .foto {
-        width: 100%;
         height: 240px;
     }
-}
 
-@media (max-width: 380px) {
-    .menu .iconos {
-        gap: 20px;
+    .texto {
+        bottom: 20px;
     }
 
-    .menu .iconos > span.material-symbols-outlined,
-    .menu .iconos .icono-perfil > span.material-symbols-outlined {
-        font-size: 23px !important;
+    .texto h1 {
+        font-size: 20px;
     }
 }
